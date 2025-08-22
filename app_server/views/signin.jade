@@ -1,0 +1,14 @@
+extends layout
+
+block content
+  h1= title
+  form(action="/signin", method="post")
+    div
+      label(for="username") Username:
+      input(type="text", name="username")
+    div
+      label(for="password") Password:
+      input(type="password", name="password")
+    div
+      button(type="submit") Sign In
+
