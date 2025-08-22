@@ -1,6 +1,10 @@
 extends layout
 
 block content
-  h1= message
-  h2= error.status
-  
+  h1 Error
+  if error && error.status
+    h2 Status: #{error.status}
+  if message
+    p #{message}
+  else
+    p An unexpected error occurred.
